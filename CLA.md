@@ -10,7 +10,7 @@
 >
 > You sign it once, by following the link that the CLA Assistant bot posts on
 > your first pull request. It does not change the project's
-> [MIT License](https://github.com/tushar-mahalya/kdev/blob/main/LICENSE).
+> [MIT License](https://github.com/kdev-cli/kdev/blob/main/LICENSE).
 
 Thank you for your interest in kdev (the "Project"), maintained by
 Tushar Sharma (GitHub: [tushar-mahalya](https://github.com/tushar-mahalya))

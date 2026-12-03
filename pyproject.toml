@@ -39,9 +39,9 @@ dependencies = [
 [project.urls]
 Homepage = "https://kdev-cli.pages.dev"
 Documentation = "https://kdev-cli.pages.dev/docs/"
-Repository = "https://github.com/tushar-mahalya/kdev"
-Issues = "https://github.com/tushar-mahalya/kdev/issues"
-Changelog = "https://github.com/tushar-mahalya/kdev/blob/main/CHANGELOG.md"
+Repository = "https://github.com/kdev-cli/kdev"
+Issues = "https://github.com/kdev-cli/kdev/issues"
+Changelog = "https://github.com/kdev-cli/kdev/blob/main/CHANGELOG.md"
 
 [project.scripts]
 kdev = "kdev.cli:main"

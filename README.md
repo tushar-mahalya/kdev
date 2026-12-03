@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/tushar-mahalya/kdev/main/docs/assets/kdev-logo.png" alt="kdev" width="520">
+  <img src="https://raw.githubusercontent.com/kdev-cli/kdev/main/docs/assets/kdev-logo.png" alt="kdev" width="520">
 </p>
 
 <p align="center">
@@ -9,14 +9,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/tushar-mahalya/kdev/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/tushar-mahalya/kdev/actions/workflows/ci.yml/badge.svg"></a>
+  <a href="https://github.com/kdev-cli/kdev/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/kdev-cli/kdev/actions/workflows/ci.yml/badge.svg"></a>
   <a href="https://pypi.org/project/kdev-cli/"><img alt="PyPI" src="https://img.shields.io/pypi/v/kdev-cli?logo=pypi&logoColor=white&color=00b8d4"></a>
   <a href="https://pypi.org/project/kdev-cli/"><img alt="Python versions" src="https://img.shields.io/pypi/pyversions/kdev-cli?logo=python&logoColor=white&color=3776AB"></a>
-  <a href="https://github.com/tushar-mahalya/kdev/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/tushar-mahalya/kdev?label=release&logo=github&color=2ea44f"></a>
-  <a href="https://github.com/tushar-mahalya/kdev/blob/main/LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-2ea44f"></a>
-  <a href="https://scorecard.dev/viewer/?uri=github.com/tushar-mahalya/kdev"><img alt="OpenSSF Scorecard" src="https://api.scorecard.dev/projects/github.com/tushar-mahalya/kdev/badge"></a>
+  <a href="https://github.com/kdev-cli/kdev/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/kdev-cli/kdev?label=release&logo=github&color=2ea44f"></a>
+  <a href="https://github.com/kdev-cli/kdev/blob/main/LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-2ea44f"></a>
+  <a href="https://scorecard.dev/viewer/?uri=github.com/kdev-cli/kdev"><img alt="OpenSSF Scorecard" src="https://api.scorecard.dev/projects/github.com/kdev-cli/kdev/badge"></a>
   <a href="https://kdev-cli.pages.dev"><img alt="Website" src="https://img.shields.io/badge/website-kdev--cli.pages.dev-00b8d4"></a>
-  <a href="https://github.com/tushar-mahalya/kdev/blob/main/CONTRIBUTING.md"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-00b8d4"></a>
+  <a href="https://github.com/kdev-cli/kdev/blob/main/CONTRIBUTING.md"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-00b8d4"></a>
 </p>
 
 <p align="center">
@@ -24,7 +24,7 @@
   <a href="https://kdev-cli.pages.dev/docs/">Docs</a> ·
   <a href="https://kdev-cli.pages.dev/docs/how-it-works/">How it works</a> ·
   <a href="https://kdev-cli.pages.dev/docs/commands/">Commands</a> ·
-  <a href="https://github.com/tushar-mahalya/kdev/blob/main/CHANGELOG.md">Changelog</a>
+  <a href="https://github.com/kdev-cli/kdev/blob/main/CHANGELOG.md">Changelog</a>
 </p>
 
 ## Why kdev
@@ -135,15 +135,15 @@ Most messages name the command that fixes them. Common ones are listed in
 - [How it works](https://kdev-cli.pages.dev/docs/how-it-works/): the architecture, what `kdev up` does, how files persist, with diagrams
 - [Your files](https://kdev-cli.pages.dev/docs/files/) and [Several accounts, several machines](https://kdev-cli.pages.dev/docs/accounts/)
 - [Security and limits](https://kdev-cli.pages.dev/docs/security/)
-- [Architecture for contributors](https://github.com/tushar-mahalya/kdev/blob/main/docs/ARCHITECTURE.md), including how the code is laid out
+- [Architecture for contributors](https://github.com/kdev-cli/kdev/blob/main/docs/ARCHITECTURE.md), including how the code is laid out
 
 ## Contributing
 
 Bug reports, fixes, docs and features are welcome. For anything bigger than a
 fix, open an issue first. Questions go to
-[Discussions](https://github.com/tushar-mahalya/kdev/discussions). How to set
+[Discussions](https://github.com/kdev-cli/kdev/discussions). How to set
 up, test without spending GPU quota, and send a pull request:
-[CONTRIBUTING.md](https://github.com/tushar-mahalya/kdev/blob/main/CONTRIBUTING.md).
+[CONTRIBUTING.md](https://github.com/kdev-cli/kdev/blob/main/CONTRIBUTING.md).
 
 ## Security
 
@@ -153,10 +153,10 @@ with Can Edit. Kaggle allows one account per person and restricts tunnelling
 out of notebooks; know the rules you are working under. Details are in
 [Security and limits](https://kdev-cli.pages.dev/docs/security/). Report a
 vulnerability privately, as
-[SECURITY.md](https://github.com/tushar-mahalya/kdev/blob/main/SECURITY.md)
+[SECURITY.md](https://github.com/kdev-cli/kdev/blob/main/SECURITY.md)
 describes.
 
 ## License
 
-[MIT](https://github.com/tushar-mahalya/kdev/blob/main/LICENSE). kdev is an
+[MIT](https://github.com/kdev-cli/kdev/blob/main/LICENSE). kdev is an
 independent project, not affiliated with Kaggle, Google or Cloudflare.

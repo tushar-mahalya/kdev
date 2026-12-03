@@ -17,7 +17,7 @@ The package is `kdev-cli` (PyPI does not allow `kdev`); the command it installs
 is `kdev`. Upgrade with `uv tool upgrade kdev-cli`.
 
 To run what is on `main` but not released yet:
-`uv tool install git+https://github.com/tushar-mahalya/kdev`.
+`uv tool install git+https://github.com/kdev-cli/kdev`.
 
 `kdev setup` does only what is missing, so it is safe to run again at any
 time. It will:
