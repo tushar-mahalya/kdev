@@ -1,0 +1,3 @@
+# Verified false positives: the fingerprint of each gitleaks finding that is not a secret.
+# A placeholder <token> and a public Kaggle session number in a test docstring.
+b479b6ed833d1ca78ef35beed525360ad0c7545a:tests/test_bootstrap.py:generic-api-key:223
