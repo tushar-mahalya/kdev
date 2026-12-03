@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        For a question about using kdev, ask in [Q&A](https://github.com/tushar-mahalya/kdev/discussions/categories/q-a) instead.
+        For a question about using kdev, ask in [Q&A](https://github.com/kdev-cli/kdev/discussions/categories/q-a) instead.
   - type: input
     id: location
     attributes:

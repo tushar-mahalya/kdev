@@ -13,7 +13,7 @@ Security fixes go into the latest release only. Upgrade with
 ## Reporting a vulnerability
 
 Please report it **privately** through GitHub's private vulnerability reporting:
-**<https://github.com/tushar-mahalya/kdev/security/advisories/new>**. Don't open
+**<https://github.com/kdev-cli/kdev/security/advisories/new>**. Don't open
 a public issue, discussion or pull request for it.
 
 Tell us, as far as you can:
@@ -40,12 +40,15 @@ Sigstore-signed build provenance for its wheel and sdist. To check that a file
 was built from this repository by its release workflow:
 
 ```bash
-gh attestation verify kdev_cli-0.2.0-py3-none-any.whl --repo tushar-mahalya/kdev
+gh attestation verify kdev_cli-<version>-py3-none-any.whl --repo kdev-cli/kdev
 ```
 
 The same signed provenance is attached to each GitHub release as
 `kdev_cli-<version>.sigstore.json`, for checking without going to GitHub:
-`gh attestation verify <file> --repo tushar-mahalya/kdev --bundle kdev_cli-<version>.sigstore.json`.
+`gh attestation verify <file> --repo kdev-cli/kdev --bundle kdev_cli-<version>.sigstore.json`.
+Releases up to 0.2.0 were built before the repository moved to the kdev-cli
+organization, so their provenance names `tushar-mahalya/kdev`: check those with
+`--repo tushar-mahalya/kdev`.
 The files on PyPI carry their own attestations, shown under "Verified details"
 on the project page.
 

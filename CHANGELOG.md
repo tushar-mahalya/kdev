@@ -7,6 +7,9 @@ All notable changes are recorded here. The format follows
 ## [Unreleased]
 
 ### Changed
+- The repository moved to the kdev-cli organization: it is now
+  <https://github.com/kdev-cli/kdev>. Old links, clones and
+  `uv tool install git+https://github.com/tushar-mahalya/kdev` redirect.
 - The minimum versions of two dependencies are now the ones kdev works with:
   typer 0.27.2 (0.27.0 and 0.27.1 crash when a command fails) and questionary 2.1
   (2.0 fails on every numbered list prompt). CI now runs the tests against the

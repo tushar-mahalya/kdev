@@ -192,7 +192,7 @@ const payload = JSON.stringify({ edges, flows, nodes: nodes.map(({ id, t, s, d, 
   type Node = { id: string; t: string; s: string; d: string; facts?: string[]; src?: string };
 
   const NS = 'http://www.w3.org/2000/svg';
-  const REPO = 'https://github.com/tushar-mahalya/kdev/blob/main/';
+  const REPO = 'https://github.com/kdev-cli/kdev/blob/main/';
 
   function setup() {
     const dlg = document.querySelector<HTMLDialogElement>('[data-arch]');

@@ -2,12 +2,12 @@
 
 ## Get help
 
-- **Questions and ideas:** use [GitHub Discussions](https://github.com/tushar-mahalya/kdev/discussions).
+- **Questions and ideas:** use [GitHub Discussions](https://github.com/kdev-cli/kdev/discussions).
   Choose *Q&A* for how to do something or whether what you see is expected.
-- **Bugs:** open a [bug report](https://github.com/tushar-mahalya/kdev/issues/new?template=bug_report.yml).
+- **Bugs:** open a [bug report](https://github.com/kdev-cli/kdev/issues/new?template=bug_report.yml).
   Include the output of the same command with `-v`, the kdev version and your
   operating system.
-- **Documentation problems:** open a [documentation issue](https://github.com/tushar-mahalya/kdev/issues/new?template=documentation.yml).
+- **Documentation problems:** open a [documentation issue](https://github.com/kdev-cli/kdev/issues/new?template=documentation.yml).
 - **Security issues:** do not use a public issue. Follow [SECURITY.md](SECURITY.md).
 
 ## Before you ask

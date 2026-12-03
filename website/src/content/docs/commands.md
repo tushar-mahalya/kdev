@@ -7,7 +7,7 @@ order: 6
 
 > `kdev forward`, `kdev history` and the 15- and 5-minute end-of-session
 > warnings are on `main` and ship in the next release. To use them now:
-> `uv tool install git+https://github.com/tushar-mahalya/kdev`.
+> `uv tool install git+https://github.com/kdev-cli/kdev`.
 
 | command | what it does |
 |---|---|

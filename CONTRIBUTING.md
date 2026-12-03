@@ -16,15 +16,15 @@ in [SUPPORT.md](SUPPORT.md).
 
 ## Ways to help
 
-- **Ask a question** in [Discussions](https://github.com/tushar-mahalya/kdev/discussions):
+- **Ask a question** in [Discussions](https://github.com/kdev-cli/kdev/discussions):
   how to do something, or whether what you see is expected.
 - **Report a bug.** Open an issue with what you ran, what you expected and
   what happened. The output of the same command with `-v` (`kdev -v up …`)
   helps most. It logs every Kaggle API call; check it for anything you would
   rather not share before you paste it.
 - **Fix something.** Issues labelled
-  [`good first issue`](https://github.com/tushar-mahalya/kdev/labels/good%20first%20issue)
-  are small and well described; [`help wanted`](https://github.com/tushar-mahalya/kdev/labels/help%20wanted)
+  [`good first issue`](https://github.com/kdev-cli/kdev/labels/good%20first%20issue)
+  are small and well described; [`help wanted`](https://github.com/kdev-cli/kdev/labels/help%20wanted)
   ones are bigger. Say in the issue that you are on it, so two people don't
   fix the same thing.
 - **Improve the docs.** If something was unclear when you set up, it will
@@ -38,7 +38,7 @@ in [SUPPORT.md](SUPPORT.md).
 You need Python 3.11+ and [uv](https://docs.astral.sh/uv/).
 
 ```bash
-git clone https://github.com/tushar-mahalya/kdev && cd kdev
+git clone https://github.com/kdev-cli/kdev && cd kdev
 uv sync
 uv run pre-commit install        # hooks on commit and commit message, tests on push
 uv run basedpyright              # basic-mode type check, also on every commit
@@ -191,12 +191,12 @@ not required checks.
 
 The files are not applied by themselves. A maintainer applies a changed one
 with the GitHub CLI, `POST` for a ruleset that does not exist yet and `PUT`
-with its ID to update one (`gh api repos/tushar-mahalya/kdev/rulesets` lists
+with its ID to update one (`gh api repos/kdev-cli/kdev/rulesets` lists
 the IDs):
 
 ```bash
-gh api repos/tushar-mahalya/kdev/rulesets --method POST --input .github/rulesets/main-integrity.json
-gh api repos/tushar-mahalya/kdev/rulesets/<id> --method PUT --input .github/rulesets/main.json
+gh api repos/kdev-cli/kdev/rulesets --method POST --input .github/rulesets/main-integrity.json
+gh api repos/kdev-cli/kdev/rulesets/<id> --method PUT --input .github/rulesets/main.json
 ```
 
 ## Releasing
